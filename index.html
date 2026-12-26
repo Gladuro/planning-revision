@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Planning de révision</title>
+<meta name="description" content="Un calendrier de révision avec des tâches à cocher chaque jour.">
+<meta name="theme-color" content="#f7f8fd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14162b" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-title" content="Révisions">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="view"></main>
+<nav aria-label="Sections">
+  <button type="button" data-tab="calendar">Calendrier</button>
+  <button type="button" data-tab="settings">Matières</button>
+</nav>
+<dialog id="dialog"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>Ce site a besoin de JavaScript pour fonctionner.</noscript>
+<script src="tasks.js"></script>
+<script src="store.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
